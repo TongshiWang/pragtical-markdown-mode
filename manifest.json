@@ -1,0 +1,24 @@
+{
+  "addons": [
+    {
+      "id": "markdown_mode",
+      "name": "Markdown Mode",
+      "description": "Adds a DocLens-style top toolbar (Reading Mode / Source Mode / Split Preview) and configurable default open mode (Reading / Source / Remember Last) for Markdown files (.md / .markdown) in Pragtical.",
+      "version": "1.0.0",
+      "mod_version": "3",
+      "type": "plugin",
+      "path": "plugins/markdown_mode",
+      "tags": [
+        "markdown",
+        "preview",
+        "reader",
+        "toolbar",
+        "editor"
+      ],
+      "extra": {
+        "author": "TongshiWang",
+        "license": "MIT"
+      }
+    }
+  ]
+}
